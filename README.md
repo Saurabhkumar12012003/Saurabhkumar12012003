@@ -1,14 +1,10 @@
 &#x20;\<div align="center">
 
-
-
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=28\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=700\&lines=Hi%2C+I)'m+Saurabh+Kumar+%F0%9F%91%8B;Java+Full+Stack+Developer;Building+Scalable+Web+Applications;DSA+%7C+Spring+Boot+%7C+React+%7C+MySQL" alt="Typing SVG" />
 
 ### 🚀 Java Full Stack Developer | Software Engineer | Problem Solver
 
 \<p> \<a href="[https://github.com/Saurabhkumar12012003](https://github.com/Saurabhkumar12012003)">\<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>\</a> \<a href="[https://www.linkedin.com/in/saurabh-kumar-7b1a36409/](https://www.linkedin.com/in/saurabh-kumar-7b1a36409/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>\</a> \<a href="[https://leetcode.com/u/Saurabh9820/](https://leetcode.com/u/Saurabh9820/)">\<img src="[https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>\</a> \</p>
-
-
 
 \</div>
 
@@ -32,17 +28,14 @@
 
 
 
-
-
-
+\
 
 
 ### Frontend Development
 
 
 
-
-
+\
 
 
 ### Backend & Database
@@ -52,11 +45,7 @@
 
 
 
-
-
-
-
-
+\
 
 
 ### Tools & Cloud
@@ -64,9 +53,7 @@
 
 
 
-
-
-
+\
 
 
 ---
@@ -157,19 +144,11 @@
 
 \<div align="center">
 
-
-
 \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Saurabhkumar12012003&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Saurabhkumar12012003\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
-
-
 
 \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Saurabhkumar12012003&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Saurabhkumar12012003\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
 
-
-
 \<img width="90%" src="[https://streak-stats.demolab.com?user=Saurabhkumar12012003&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Saurabhkumar12012003\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-
 
 \</div>
 
@@ -179,11 +158,7 @@
 
 \<div align="center">
 
-
-
 \<img src="[https://leetcard.jacoblin.cool/Saurabh9820?theme=dark&font=Fira%20Code&ext=heatmap](https://leetcard.jacoblin.cool/Saurabh9820?theme=dark\&font=Fira%20Code\&ext=heatmap)" width="90%" alt="LeetCode Statistics"/>
-
-
 
 \</div>
 
@@ -193,11 +168,7 @@
 
 \<div align="center">
 
-
-
 \<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake Animation"/>
-
-
 
 \</div>
 
@@ -207,20 +178,12 @@
 
 \<div align="center">
 
-
-
-\<a href="[https://www.linkedin.com/in/saurabh-kumar-7b1a36409/](https://www.linkedin.com/in/saurabh-kumar-7b1a36409/)">LinkedIn\</a> •\
-\<a href="[https://github.com/Saurabhkumar12012003](https://github.com/Saurabhkumar12012003)">GitHub\</a> •\
+\<a href="[https://www.linkedin.com/in/saurabh-kumar-7b1a36409/](https://www.linkedin.com/in/saurabh-kumar-7b1a36409/)">LinkedIn\</a> •
+\<a href="[https://github.com/Saurabhkumar12012003](https://github.com/Saurabhkumar12012003)">GitHub\</a> •
 \<a href="[https://leetcode.com/u/Saurabh9820/](https://leetcode.com/u/Saurabh9820/)">LeetCode\</a>
-
-
 
 **Thanks for visiting my GitHub profile! ⭐**
 
-
-
 *Building, Learning, Solving & Growing Every Day.*
-
-
 
 \</div>
